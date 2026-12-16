@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# ADK local state
+.adk/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv*/
+venv/
+
+# OS files
+.DS_Store
